@@ -1,0 +1,13 @@
+Hello Nexus Mods team,
+
+I have attached the complete project source for FirstPersonView 1.10.34-1 for Enshrouded. The archive covers the following files:
+
+- first_person_view.dll used by both the Kiln and Shroudtopia packages
+- FPVConfigTool.html, including the editable HTML, CSS, JavaScript and generator
+- FPVConfigTool.exe, including the C++ WebView2 host, local configuration handling, icon and embedded resources
+
+README-REVIEW.md at the archive root contains the build instructions, dependency versions and file map. The REVIEW folder contains the original release hashes and an optional read-only comparison script.
+
+A clean rebuild reproduced the HTML byte for byte. The only differences in the rebuilt DLL and EXE were linker timestamps. Both application binaries contain the same code as their respective release builds.
+
+Thank you for reviewing the submission.

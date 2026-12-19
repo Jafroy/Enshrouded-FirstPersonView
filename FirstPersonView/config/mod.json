@@ -1,0 +1,7 @@
+{
+  "id": "first_person_view",
+  "name": "FirstPersonView",
+  "version": "1.10.34-1",
+  "description": "First-person camera for Enshrouded",
+  "side": "client"
+}

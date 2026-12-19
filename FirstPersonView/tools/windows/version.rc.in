@@ -1,0 +1,27 @@
+#include <winver.h>
+1 VERSIONINFO
+ FILEVERSION @FPV_RESOURCE_VERSION@
+ PRODUCTVERSION @FPV_RESOURCE_VERSION@
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE @FPV_KIND@
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "FPV Project"
+   VALUE "FileDescription", "@FPV_DISPLAY@"
+   VALUE "FileVersion", "@FPV_VERSION@"
+   VALUE "InternalName", "@FPV_INTERNAL@"
+   VALUE "OriginalFilename", "@FPV_FILE@"
+   VALUE "ProductName", "@FPV_DISPLAY@"
+   VALUE "ProductVersion", "@FPV_VERSION@"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

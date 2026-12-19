@@ -1,0 +1,10 @@
+# The manifest is the common release version for both binaries and the UI.
+set(FPV_MANIFEST "${CMAKE_CURRENT_LIST_DIR}/../../config/mod.json")
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${FPV_MANIFEST}")
+file(READ "${FPV_MANIFEST}" fpv_manifest)
+string(JSON FPV_VERSION GET "${fpv_manifest}" version)
+if(NOT FPV_VERSION MATCHES "^([0-9]+)[.]([0-9]+)[.]([0-9]+)-([0-9]+)$")
+  message(FATAL_ERROR "Expected major.minor.patch-revision in config/mod.json")
+endif()
+set(FPV_NUMERIC "${CMAKE_MATCH_1}.${CMAKE_MATCH_2}.${CMAKE_MATCH_3}.${CMAKE_MATCH_4}")
+string(REPLACE "." "," FPV_RESOURCE_VERSION "${FPV_NUMERIC}")

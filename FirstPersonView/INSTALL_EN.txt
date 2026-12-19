@@ -1,0 +1,24 @@
+FirstPersonView 1.10.34-1
+Enshrouded 1326332 / Steam 27410447 · Windows x64 client
+
+Close the game. If using the complete download, extract the outer ZIP into a separate folder. Choose one loader. Loaders are not included.
+
+Kiln Launcher
+
+1. Import FirstPersonView-Kiln.zip into Library. Keep the DLL and mod.json together.
+2. Add first_person_view to your own profile. Select version 1.10.34-1 explicitly if more than one version is available. Enable the mod and apply the profile.
+3. Launch through Kiln. Enter a world and press DELETE to toggle the camera. Your existing binding takes priority. If INSERT opens the Kiln menu, change your camera key in Config Tool.
+
+Standalone Shroudtopia
+
+1. Back up shroudtopia.json and remove previous copies of the mod from the game's mods folder.
+2. Copy mods/first_person_view.dll from FirstPersonView-Shroudtopia.zip to the mods folder next to enshrouded.exe.
+3. Enter a world and press INSERT to toggle. Existing bindings take priority.
+
+Configuration
+
+Close the game. Run FPVConfigTool.exe from a separate folder. The Windows app uses Microsoft Edge WebView2 Runtime. For Kiln, confirm the active profile and settings path. If the file does not exist, apply the profile, launch the game once and close it. Reconnect after profile changes. For standalone Shroudtopia, select the game directory. The tool creates a backup next to the file before saving. Restart the game to apply changes.
+
+Alternatively, open FPVConfigTool.html in Edge or Chrome. For protected AppData folders, open shroudtopia.json as a file, download a backup and your edited copy, then replace the original in your chosen profile. Use Enshrouded\kiln\profile.json to display the expected path.
+
+To uninstall, disable the mod in Kiln and apply the profile, or remove only mods/first_person_view.dll in a standalone installation.

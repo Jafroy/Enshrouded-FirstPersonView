@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FirstPersonView @FPV_VERSION@ · Config Tool</title>
+<style>/*STYLE*/</style>
+</head><body>
+<header><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 16V5h11m12 0h11v11M3 24v11h11m12 0h11V24M7 25l9-13 6 9 4-5 7 9"/><circle cx="20" cy="27" r="2" fill="currentColor"/></svg><div>FirstPerson<span>View</span><small>ENSHROUDED</small></div></div>
+<div class="binding"><div><button id="folder" data-t="folder"></button><small id="example" data-t="example"></small></div>
+<div><button id="rebind" data-t="rebind"></button><small id="rebindHint" data-t="rebindHelp"></small></div>
+<div id="path" role="status"></div></div><div class="tools"><select id="lang" aria-label="Language"><option>Русский</option><option>English</option><option>Français</option><option>Deutsch</option><option>日本語</option><option>简体中文</option></select></div></header>
+<div id="shell">
+<aside><label for="environment" data-t="kMode"></label><select id="environment"><option value="classic" data-t="kClassic"></option><option value="kiln">Kiln</option></select><nav></nav>
+<section><small data-t="profiles"></small><select id="preset"></select>
+<div class="tools"><button id="add" data-t="add"></button><button id="remove" data-t="remove"></button></div>
+<div class="tools"><button id="import" data-t="import"></button><button id="export" data-t="export"></button></div>
+</section>
+<section><small data-t="status"></small><strong id="compat"></strong><button id="check" data-t="check"></button></section></aside>
+<main><small hidden id="dev" data-t="dev"></small><div class="bar"><h1></h1><button id="all" data-t="all"></button></div>
+<div id="kFiles" hidden>
+<div class="tools"><button id="kOpenFile" data-t="kOpenFile"></button><button id="kLocate" data-t="kLocate"></button></div>
+<small data-t="kSteps"></small>
+<code id="kHint"></code>
+</div>
+<div id="kStatus" hidden></div><p id="intro"></p><div id="list"></div>
+<div id="diagnostics" hidden><div class="tools"><button id="report" data-t="report"></button><button id="log" data-t="log"></button></div><pre id="preview"></pre></div>
+</main></div>
+<footer><div><strong id="notice" role="status"></strong><small id="foot"></small></div>
+<div class="tools"><button id="backup" data-t="backup"></button><button id="download" data-t="download"></button><button id="save" data-t="save"></button></div></footer>
+<!--SCRIPTS-->
+</body></html>
