@@ -1,0 +1,865 @@
+{
+  "sha256": "189a2b130a91ebcd87a5735c48e54ec6f6e29f8c91db6d49c3fece672add8478",
+  "timestamp": 1797334255,
+  "size": 44310528,
+  "base": 5368709120,
+  "registry": [
+    {
+      "name": "player_camera_control",
+      "str": 31869496,
+      "at": 31864944,
+      "fn": 2854592,
+      "entry": "48894c2408554154488dac24c8f7ffff4881"
+    },
+    {
+      "name": "player_camera_transform",
+      "str": 31869520,
+      "at": 31865504,
+      "fn": 2861280,
+      "entry": "405557488dac24b8feffff4881ec48020000"
+    },
+    {
+      "name": "local_player_hide",
+      "str": 31708504,
+      "at": 31705152,
+      "fn": 3725168,
+      "entry": "40574881eca000000041b850000000488d54"
+    },
+    {
+      "name": "local_visual_equipment_hide",
+      "str": 31708560,
+      "at": 31706224,
+      "fn": 3726432,
+      "entry": "48895c24084889742410574881ec80000000"
+    },
+    {
+      "name": "render_equipment_models_ag2",
+      "str": 31708592,
+      "at": 31706928,
+      "fn": 3726640,
+      "entry": "48895c240855488dac2470ffffff4881ec90"
+    },
+    {
+      "name": "actor_rotation",
+      "str": 31644648,
+      "at": 31609552,
+      "fn": 2558704,
+      "entry": "48894c24085553488dac24a8e9ffffb85817"
+    },
+    {
+      "name": "locomotion_animation",
+      "str": 31778848,
+      "at": 31772048,
+      "fn": 4444752,
+      "entry": "40554154488dac2468f6ffff4881ec980a00"
+    },
+    {
+      "name": "render_transform",
+      "str": 31937664,
+      "at": 31908944,
+      "fn": 3245024,
+      "entry": "48897c241855488d6c24a94881ecb0000000"
+    },
+    {
+      "name": "render_transform_with_teleport",
+      "str": 31937752,
+      "at": 31910400,
+      "fn": 3246560,
+      "entry": "405556488dac24b8fcffff4881ec48040000"
+    }
+  ],
+  "cameras": [
+    {
+      "name": "( uint8 )CameraId::EntityCamera",
+      "str": 22361568,
+      "at": 22360896,
+      "id": 0
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSpawning",
+      "str": 22361600,
+      "at": 22360912,
+      "id": 1
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSpawningDolly",
+      "str": 22361640,
+      "at": 22360928,
+      "id": 2
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraRespawning",
+      "str": 22361688,
+      "at": 22360944,
+      "id": 3
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraDefault",
+      "str": 22361736,
+      "at": 22360960,
+      "id": 4
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraDefaultTarget",
+      "str": 22361776,
+      "at": 22360976,
+      "id": 5
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSprintingTarget",
+      "str": 22361872,
+      "at": 22361008,
+      "id": 6
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSprinting",
+      "str": 22361824,
+      "at": 22360992,
+      "id": 7
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraRangedBowDefault",
+      "str": 22361920,
+      "at": 22361024,
+      "id": 8
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraRangedBowSneaking",
+      "str": 22361968,
+      "at": 22361040,
+      "id": 9
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraRangedStaffDefault",
+      "str": 22362024,
+      "at": 22361056,
+      "id": 10
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraRangedStaffSneaking",
+      "str": 22362080,
+      "at": 22361072,
+      "id": 11
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHipfire",
+      "str": 22362136,
+      "at": 22361088,
+      "id": 12
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHipfireStaffChanneling",
+      "str": 22362176,
+      "at": 22361104,
+      "id": 13
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHipfireStaffChannelingTarget",
+      "str": 22362232,
+      "at": 22361120,
+      "id": 14
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraExecute",
+      "str": 22362296,
+      "at": 22361136,
+      "id": 15
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraIdle",
+      "str": 22362336,
+      "at": 22361152,
+      "id": 16
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSitting",
+      "str": 22362376,
+      "at": 22361168,
+      "id": 18
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraCooking",
+      "str": 22362416,
+      "at": 22361184,
+      "id": 19
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHookShot",
+      "str": 22362456,
+      "at": 22361200,
+      "id": 21
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraGlider",
+      "str": 22362496,
+      "at": 22361216,
+      "id": 22
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraSwimming",
+      "str": 22362536,
+      "at": 22361232,
+      "id": 23
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraDiving",
+      "str": 22362576,
+      "at": 22361248,
+      "id": 24
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHeadDivingStart",
+      "str": 22362616,
+      "at": 22361264,
+      "id": 25
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraHeadDivingDefault",
+      "str": 22362664,
+      "at": 22361280,
+      "id": 26
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraDialogue",
+      "str": 22362720,
+      "at": 22361296,
+      "id": 27
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraAltar",
+      "str": 22362760,
+      "at": 22361312,
+      "id": 28
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraObelisk",
+      "str": 22362800,
+      "at": 22361328,
+      "id": 30
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraShroudForge",
+      "str": 22362840,
+      "at": 22361344,
+      "id": 31
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingAltar",
+      "str": 22362888,
+      "at": 22361360,
+      "id": 32
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingFirstPerson",
+      "str": 22362936,
+      "at": 22361376,
+      "id": 34
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingFirstPersonSneak",
+      "str": 22362992,
+      "at": 22361392,
+      "id": 35
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingThirdPerson",
+      "str": 22363048,
+      "at": 22361408,
+      "id": 36
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingFlySparkMode",
+      "str": 22363104,
+      "at": 22361424,
+      "id": 37
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraBuildingFlySparkModeSprinting",
+      "str": 22363160,
+      "at": 22361440,
+      "id": 38
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFishing",
+      "str": 22363224,
+      "at": 22361456,
+      "id": 39
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFishingHardFocusFloat",
+      "str": 22363264,
+      "at": 22361472,
+      "id": 40
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFishingSoftFocusFloat",
+      "str": 22363320,
+      "at": 22361488,
+      "id": 41
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFishingVictory",
+      "str": 22363376,
+      "at": 22361504,
+      "id": 42
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFreeAimWandDefault",
+      "str": 22363424,
+      "at": 22361520,
+      "id": 43
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFreeAimWandSprinting",
+      "str": 22363480,
+      "at": 22361536,
+      "id": 44
+    },
+    {
+      "name": "( uint8 )CameraId::PlayerCameraFreeAimWandSneaking",
+      "str": 22363536,
+      "at": 22361552,
+      "id": 45
+    }
+  ],
+  "stanceFields": [
+    {
+      "name": "lastAnimationInputSpeed",
+      "at": 26619840,
+      "str": 30312240,
+      "offset": 100
+    },
+    {
+      "name": "inCombatStance",
+      "at": 26620080,
+      "str": 30313320,
+      "offset": 108
+    }
+  ],
+  "renderFields": [
+    {
+      "name": "packedTransform",
+      "at": 24179424,
+      "str": 30182352,
+      "offset": 0
+    },
+    {
+      "name": "flagsAndEmissiveFactor",
+      "at": 24179616,
+      "str": 29697240,
+      "offset": 44
+    },
+    {
+      "name": "dissolveParameters",
+      "at": 24179664,
+      "str": 29697392,
+      "offset": 48
+    },
+    {
+      "name": "alphaClip",
+      "at": 24179760,
+      "str": 29697576,
+      "offset": 68
+    },
+    {
+      "name": "skinMatrixOffset",
+      "at": 24180000,
+      "str": 29698576,
+      "offset": 108
+    },
+    {
+      "name": "modelIndex",
+      "at": 24180144,
+      "str": 30973168,
+      "offset": 120
+    },
+    {
+      "name": "groupMask",
+      "at": 24180192,
+      "str": 29699008,
+      "offset": 124
+    }
+  ],
+  "calls": [
+    {
+      "name": "select",
+      "at": 2861026,
+      "fn": 15470080,
+      "context": "85f803000048898510030000e81966c000488b8dd0000000488d950002",
+      "entry": "48895c240848896c2410488974241848897c2420"
+    },
+    {
+      "name": "pivot",
+      "at": 2861586,
+      "fn": 15441648,
+      "context": "0f5905ab7c140166440f5ac0e8d9f4bf00488b442478488b8850260000",
+      "entry": "488bc4488958084889781055488d68a14881ecf0"
+    },
+    {
+      "name": "pose",
+      "at": 2863162,
+      "fn": 10261680,
+      "context": "50000000488d542460488bcfe871e4700084c00f8579f9ffff440f28bc",
+      "entry": "40574883ec204c8b01488bfa8b41084c8bc9493b"
+    },
+    {
+      "name": "mesh",
+      "at": 3725292,
+      "fn": 4834976,
+      "context": "c00f84a6000000488b4c2438e8afee100084c0743c488b4c24684885c9",
+      "entry": "837950000f95c0c3cccccccccccccccc488bc448"
+    },
+    {
+      "name": "gear",
+      "at": 3726493,
+      "fn": 15483712,
+      "context": "4c24708bd80fb69160140000e89e66b30041b850000000488d54243048",
+      "entry": "4c8b49304c8d81c82000004d85c97510488d05ca"
+    },
+    {
+      "name": "entity",
+      "at": 3726918,
+      "fn": 3728672,
+      "context": "80000000488b45d848894528e8d506000041b8c0000000488d54243048",
+      "entry": "40555356574154415541564157488dac2458faff"
+    },
+    {
+      "name": "slots",
+      "at": 3728921,
+      "fn": 3706304,
+      "context": "05000048c744246818000000e8a2a7ffff498b47208bbdf00500004438",
+      "entry": "488bc4488958084c894018488950105556574154"
+    },
+    {
+      "name": "hud",
+      "at": 12416104,
+      "fn": 13945568,
+      "context": "28488d85e800000048894540e873561700488d542440488d8dc0000000",
+      "entry": "488bc44889581048897018555741544156415748"
+    },
+    {
+      "name": "commit",
+      "at": 2861045,
+      "fn": 15622944,
+      "context": "8dd0000000488d9500020000e826bbc200488b85000400004883f80972",
+      "entry": "488bc44889580848897010488978185541564157"
+    },
+    {
+      "name": "stanceAnimation",
+      "at": 4466016,
+      "fn": 10261680,
+      "context": "010000498bccf3440f116064e84b6f5800f30f10355301fc0066440f6f",
+      "entry": "40574883ec204c8b01488bfa8b41084c8bc9493b"
+    },
+    {
+      "name": "bodyTurn",
+      "at": 2581865,
+      "fn": 10261680,
+      "context": "8d55c0488bcb41b840010000e8422f750084c00f85faa6ffff440f28bc",
+      "entry": "40574883ec204c8b01488bfa8b41084c8bc9493b"
+    },
+    {
+      "name": "renderHistory",
+      "at": 3245279,
+      "fn": 3145712,
+      "context": "8b4d174c8bce4c8bc7488bd3e80c7bfeffe9d60000004c8b553f488b4d",
+      "entry": "488bc44c8940185553488d68b84881ec38010000"
+    },
+    {
+      "name": "renderNormal",
+      "at": 3245356,
+      "fn": 3116528,
+      "context": "4d174c8b4ddf4c8bc7488bd3e8bf08feff488b4d3f4885c974220fb645",
+      "entry": "488bc44889580848897010488978185541544155"
+    },
+    {
+      "name": "renderLocal",
+      "at": 3248099,
+      "fn": 3116528,
+      "context": "8b4da84c8bcb4c8bc6488bd7e808fefdff488b4dd04885c974220fb645",
+      "entry": "488bc44889580848897010488978185541544155"
+    },
+    {
+      "name": "headUpload",
+      "at": 1146136,
+      "fn": 711216,
+      "context": "2450498b8f48090000418bd4e8135df9ff84c0744a0fb6861001000049",
+      "entry": "48895c241048896c2418565741564883ec208bea"
+    },
+    {
+      "name": "entityIdReadOnly",
+      "at": 4445034,
+      "fn": 10250000,
+      "context": "0000488d9540020000498bcce8a1935800488b8df0000000450f28e9f3",
+      "entry": "8b41084c8bc285c075068902488bc2c38d50ff48"
+    },
+    {
+      "name": "requestIdReadOnly",
+      "at": 2860516,
+      "fn": 10250000,
+      "context": "a0dc2801f30f118524020000e827c170000f289db00100000f57c00f57",
+      "entry": "8b41084c8bc285c075068902488bc2c38d50ff48"
+    },
+    {
+      "name": "rotationIdReadOnly",
+      "at": 2559098,
+      "fn": 10250000,
+      "context": "0000488d9560050000488bcbe8915a7500488b95b0000000488b5d5048",
+      "entry": "8b41084c8bc285c075068902488bc2c38d50ff48"
+    },
+    {
+      "name": "rotationAccess",
+      "at": 2581323,
+      "fn": 2483456,
+      "context": "59fef3440f59cef3440f59d6e8b081fefff3440f59c6f3440f114018f3",
+      "entry": "40534883ec30488bd9488b49284885c974220fb6"
+    }
+  ],
+  "checks": [
+    {
+      "at": 24187456,
+      "hex": "80000000040004001100000012400000"
+    },
+    {
+      "at": 24179448,
+      "hex": "0000000000000000"
+    },
+    {
+      "at": 24179640,
+      "hex": "2c00000000000000"
+    },
+    {
+      "at": 24179688,
+      "hex": "3000000000000000"
+    },
+    {
+      "at": 24179784,
+      "hex": "4400000000000000"
+    },
+    {
+      "at": 24180024,
+      "hex": "6c00000000000000"
+    },
+    {
+      "at": 24180168,
+      "hex": "7800000000000000"
+    },
+    {
+      "at": 24180216,
+      "hex": "7c00000000000000"
+    },
+    {
+      "at": 3728700,
+      "hex": "4c8bf9b818000000"
+    },
+    {
+      "at": 3932160,
+      "hex": "4885c9740b803900750980790100750332c0c3b001c3"
+    },
+    {
+      "at": 3729326,
+      "hex": "c685f8050000014d8b6758"
+    },
+    {
+      "at": 3730331,
+      "hex": "418b049c85c07434440fb68df8050000488d5570498b4f6041b8ffffffff8985f0050000488d85f00500004889457048c7457801000000e829a2d6ff498b4758488b558889b80c030000498b475889b000030000498b47584489b004030000"
+    },
+    {
+      "at": 1019392,
+      "hex": "488b89a0000000e9147e0000"
+    },
+    {
+      "at": 1022368,
+      "hex": "85d27429488b81c8010000448bc24181e0ffffff00c1ea1841381400750f4969c0b0010000480381b0010000c333c0c3"
+    },
+    {
+      "at": 1051728,
+      "hex": "488b0741b001488bcd8b1498e83f8dffff4885c0742c8b88140100004584f67408448bc1440bc6eb09448bc641f7d04423c1443bc1740b488bd0488bcde85e97ffff"
+    },
+    {
+      "at": 1025008,
+      "hex": "44898214010000"
+    },
+    {
+      "at": 1144256,
+      "hex": "488bc448894808555356574154415541564157488d6c24884881ec78010000"
+    },
+    {
+      "at": 1144333,
+      "hex": "410fb686460100008885d0000000"
+    },
+    {
+      "at": 1144422,
+      "hex": "418bc44869f0b00100004903b7b0010000"
+    },
+    {
+      "at": 1145059,
+      "hex": "8b86140100000f294424700f2945800f2945900f2945a00f2945b08945cc488b860801000048894510"
+    },
+    {
+      "at": 1145305,
+      "hex": "4c8bbdc0000000"
+    },
+    {
+      "at": 1145333,
+      "hex": "f30f108e800000000f10868800000044896d98f3410f59c84489459c0f294580f30f108684000000f3410f58c9f30f114590c7442470fffffffff3480f2cc1f30f104e7c0d000000ff0f2ff189459472520f"
+    },
+    {
+      "at": 1145554,
+      "hex": "8b4674c1e00883be30010000008944247c"
+    },
+    {
+      "at": 1145733,
+      "hex": "8b8630010000448bc085c00f848d000000498b8fe8030000410fb7c08bd048d3ea498b8ff80300004823c8493b97c8030000736a498b87c00300004d8bf548c1e206483b4c02107358488b5402084869c99800000041c1e8104803d18b020fbaf01f413bc0753a4885d2488d42084c0f45f04d85f6742a"
+    },
+    {
+      "at": 1145852,
+      "hex": "8b8e1c01000049b8abaaaaaaaaaaaaaa498bc048f7e148c1ea058955bc85d20f8425010000eb0d"
+    },
+    {
+      "at": 1146059,
+      "hex": "80be3c01000000488b4d100fb741688945c8752280bdd00000000075198079150074134d85f6740a41f6868800000002740444896dcc440fb685d80000004c8d4c2450498b8f48090000418bd4e8135df9ff84c0"
+    },
+    {
+      "at": 711290,
+      "hex": "488b4e780f1007488b467048c1e1070f1104010f104f100f114c01100f1047200f114401200f104f300f114c01300f1047400f114401400f104f500f114c01500f1047600f114401600f104f700f114c0170"
+    },
+    {
+      "at": 3247859,
+      "hex": "488d9568030000488bcee80ed86a00488b55d88b08e8937b0a0084c00f8587000000"
+    },
+    {
+      "at": 3248028,
+      "hex": "4c8b55d0488b4da8488b5c2438488bf9"
+    },
+    {
+      "at": 3245266,
+      "hex": "488b4d174c8bce4c8bc7488bd3e80c7bfeff"
+    },
+    {
+      "at": 3245346,
+      "hex": "4c8b4ddf4c8bc7488bd3e8bf08feff"
+    },
+    {
+      "at": 3245404,
+      "hex": "488b5d17f30f10431cf30f105b18f30f104b20f30f105324f30f59dbf30f59c0f30f59c9f30f58d8f30f59d20f57c0f30f58d9f30f58da0f2ec377090f57c0f30f51c3eb080f28c3e8d73c07010f28d6f30f5ed00f1043180fc6d2000f59d00f"
+    },
+    {
+      "at": 3248147,
+      "hex": "488b5da8f30f104318f30f105b1cf30f104b20f30f105324f30f59dbf30f59c0f30f59c9f30f58d8f30f59d20f57c0f30f58d9f30f58da0f2ec377090f57c0f30f51c3eb080f28c3e820320701410f28d2f30f5ed00f1043180fc6d2000f59d00f115318"
+    },
+    {
+      "at": 3116563,
+      "hex": "4c8be90f2970c8498bc80f2978b84d8bf1498bd8488bf2e8"
+    },
+    {
+      "at": 3116681,
+      "hex": "410f10060f114670410f104e100f118e80000000410f1046200f118690000000f2410f104e30f20f118ea000000044"
+    },
+    {
+      "at": 3117168,
+      "hex": "410f1145000f1045b7410f114d100fc6c0d2f30f10c30fc6c027f30f10c50fc6c039410f114520f20f1045c7f30f10c4f2410f114530"
+    },
+    {
+      "at": 3145769,
+      "hex": "4d8be94c8978c84c8bfa0f29"
+    },
+    {
+      "at": 3145887,
+      "hex": "410f1045004889442420410f1144df10410f104d10410f114cdf20410f104520410f1144df30f2410f104d30f20f10442420f2410f1144df48418944df50b8cdccccccf2410f114c"
+    },
+    {
+      "at": 3147810,
+      "hex": "410f104d180f1144242041"
+    },
+    {
+      "at": 2861504,
+      "hex": "488b5c2478488d9568010000488bcfe83cbd7000488bd38b08e8c260100084c00f8446060000"
+    },
+    {
+      "at": 10261680,
+      "hex": "40574883ec204c8b01488bfa8b41084c8bc9493b80400800007508"
+    },
+    {
+      "at": 10262393,
+      "hex": "41ff4108b001"
+    },
+    {
+      "at": 2558816,
+      "hex": "41b840010000488d55c0488bcbe83e897500"
+    },
+    {
+      "at": 2559088,
+      "hex": "488d9560050000488bcbe8915a7500488b95b0000000488b5d50488955808b38488b8580000000ffcf4889442460488b45d0"
+    },
+    {
+      "at": 2581852,
+      "hex": "488d55c0488bcb41b840010000e8422f750084c00f85faa6"
+    },
+    {
+      "at": 2579741,
+      "hex": "488b8da80000004885c974310fb685a20000004c8b8d980000004c8b8590000000488b9588000000884424280fb785a00000006689442420e856417600488b85800000000f117018"
+    },
+    {
+      "at": 2581294,
+      "hex": "488d8d80000000410f28f7f30f5ef0f30f59fef3440f59cef3440f59d6e8b081fefff3440f59c6f3440f114018f30f11781cf3440f114820f3440f115024"
+    },
+    {
+      "at": 2581683,
+      "hex": "488d8d80000000e84180feff0f10442430488b7d800f114018"
+    },
+    {
+      "at": 2581845,
+      "hex": "488b9d70160000488d55c0488bcb41b840010000e8422f750084c00f85faa6ffff"
+    },
+    {
+      "at": 2483456,
+      "hex": "40534883ec30488bd9488b49284885c974220fb643224c8b4b184c8b4310488b5308884424280fb743206689442420e87cb97700488b034883c4305bc3"
+    },
+    {
+      "at": 2854848,
+      "hex": "488b9d98000000488d95f4010000498bcce83ad77000488bd38b08e8c07a100084c00f8441180000"
+    },
+    {
+      "at": 3934880,
+      "hex": "394a040f94c0c3"
+    },
+    {
+      "at": 2860516,
+      "hex": "e827c170000f289db00100000f57c00f57c90f57d28b08488b4500898d28020000"
+    },
+    {
+      "at": 10250000,
+      "hex": "8b41084c8bc285c075068902488bc2c38d50ff488b014803d2488b88380800008b04d1418900498bc0c3"
+    },
+    {
+      "at": 2857532,
+      "hex": "410f2ff67604b30ceb73"
+    },
+    {
+      "at": 4444771,
+      "hex": "41b880010000488d55e04c8be1e85b16590041b880010000488d55e0498bcce829c25800"
+    },
+    {
+      "at": 4445335,
+      "hex": "488b5d28488d95440200000f57c048895d90"
+    },
+    {
+      "at": 4445488,
+      "hex": "488b4528488d95f0010000488d8d48070000f30f10581cf30f1060180f28cbf30f5948240f28c4f30f59"
+    },
+    {
+      "at": 4445839,
+      "hex": "488b85c8000000c6406c00"
+    },
+    {
+      "at": 4453101,
+      "hex": "488b4d00b218e8e817deff84c0740484db7421488b5d204885db741d488b5b08488d95c8060000498bcce8d4c758004839187f0541b701eb034532ff"
+    },
+    {
+      "at": 4453222,
+      "hex": "488b85c80000004c8d85d0030000488b5d90488d8d38070000410f28c1f3440f118dd80300004883c318410f14c6488bd34488786c"
+    },
+    {
+      "at": 4465990,
+      "hex": "488b85c8000000488d55e041b880010000498bccf3440f116064e84b6f5800"
+    },
+    {
+      "at": 4466047,
+      "hex": "84c00f85d9adffff"
+    },
+    {
+      "at": 27850256,
+      "hex": "70000000080008001d00000012000000"
+    },
+    {
+      "at": 26619864,
+      "hex": "6400000000000000"
+    },
+    {
+      "at": 26620104,
+      "hex": "6c00000000000000"
+    },
+    {
+      "at": 15623202,
+      "hex": "0fb6472088442420e8c11ffbff4c8bc7488b"
+    },
+    {
+      "at": 15624865,
+      "hex": "0fb64720498b7328498b7b30410f2873f0410f287be0450f2843d0450f284bc0888360140000"
+    },
+    {
+      "at": 2856961,
+      "hex": "b215498bcce8d572f6ff84c00f95c380c322"
+    },
+    {
+      "at": 2857320,
+      "hex": "b215498bcce86e71f6ff84c00f95c380c30ae93a010000b215498bcce85771f6ff84c00f95c380c308e923010000"
+    },
+    {
+      "at": 2857488,
+      "hex": "b215498bcce8c670f6ff84c074154084f6bb11000000b92d0000000f45d9e986000000"
+    },
+    {
+      "at": 2857707,
+      "hex": "488b45488818"
+    },
+    {
+      "at": 2860471,
+      "hex": "488b4548488d95f00100000fb608888d20020000"
+    },
+    {
+      "at": 2860932,
+      "hex": "4c8d8d000200008b5588448bc3488b8dd0000000"
+    },
+    {
+      "at": 15470112,
+      "hex": "450fb641208bfa488bf1443a8160140000"
+    },
+    {
+      "at": 2861557,
+      "hex": "488b55880f57c0488b4d90f2480f2a00f20f5905ab7c140166440f5ac0"
+    },
+    {
+      "at": 15442177,
+      "hex": "f30f10a3a41400004c8d9c24f0000000f20f1083781400000f28cc0f109368140000"
+    },
+    {
+      "at": 20982476,
+      "hex": "0000804f"
+    },
+    {
+      "at": 2861764,
+      "hex": "488b442470894dd0488bcf0f10000f1145d80f1048100f114de80f1040200f1145f8f20f10483048"
+    },
+    {
+      "at": 3725350,
+      "hex": "488b442440c6400100eb5c488b442470f30f10b0a4140000f30f5cb094140000"
+    },
+    {
+      "at": 3726586,
+      "hex": "488b44244040887801"
+    },
+    {
+      "at": 3728752,
+      "hex": "4c8d85f0050000498b4710488d95f805000048"
+    },
+    {
+      "at": 3728944,
+      "hex": "498b4f50448bb5f8050000e8c0190300498b4f2084c0418bf6baffffffff0f45f2"
+    },
+    {
+      "at": 3729314,
+      "hex": "0fa3c6c685f8050000007207"
+    },
+    {
+      "at": 31243176,
+      "hex": "666c6f6174696e675265736f75726365576964676574526f6f7400"
+    },
+    {
+      "at": 12416145,
+      "hex": "48b863c0779c824451f84889442450e8bbc4e6ff488b"
+    }
+  ],
+  "verified": true
+}

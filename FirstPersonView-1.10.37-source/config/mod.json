@@ -1,0 +1,7 @@
+{
+  "id": "first_person_view",
+  "name": "FirstPersonView",
+  "version": "1.10.37",
+  "description": "First-person view with integrated in-game settings and profiles",
+  "side": "client"
+}
